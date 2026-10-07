@@ -3,7 +3,7 @@
 const METRICS = [
   { value: "500+", label: "Projects completed" },
   { value: "50+", label: "Team members" },
-  { value: "10+", label: "Years experience" },
+  { value: "12+", label: "Countries served" },
   { value: "24/7", label: "Support" },
 ] as const;
 

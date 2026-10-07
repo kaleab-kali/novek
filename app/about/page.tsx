@@ -50,12 +50,12 @@ const AboutPage = () => {
               realities. So we set out to change that.
             </p>
             <p>
-              Over the past eight years, we have grown from a small team of
-              developers into a full-service technology company with more than 50
-              professionals spanning engineering, design, AI research, and
-              digital strategy. We have delivered over 150 projects across 12
-              countries, working with everyone from early-stage startups to
-              government ministries and multinational enterprises.
+              We have grown from a small team of developers into a full-service
+              technology company with more than 50 professionals spanning
+              engineering, design, AI research, and digital strategy. We have
+              delivered over 150 projects across 12 countries, working with
+              everyone from early-stage startups to government ministries and
+              multinational enterprises.
             </p>
             <p>
               Our approach is rooted in listening first and building second. We

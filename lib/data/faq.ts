@@ -21,12 +21,6 @@ export const faqItems: FAQItem[] = [
     category: "general",
   },
   {
-    question: "How long has NOVEK been in business?",
-    answer:
-      "NOVEK has been delivering software solutions for over 8 years. During this time, we have completed more than 150 projects, grown our team to over 50 professionals, and expanded our reach to serve clients in more than 12 countries.",
-    category: "general",
-  },
-  {
     question: "Does NOVEK work with international clients?",
     answer:
       "Yes. While we are rooted in Ethiopia, we actively serve clients across Africa, the Middle East, and Europe. Our team is experienced in remote collaboration, and we use modern project management tools to ensure seamless communication regardless of time zones.",

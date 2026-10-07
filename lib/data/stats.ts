@@ -2,7 +2,7 @@ import type { Metric } from "@/lib/types";
 
 export const companyStats: Metric[] = [
   { value: "150+", label: "Projects Delivered" },
-  { value: "8+", label: "Years of Experience" },
+  { value: "100%", label: "Code Ownership" },
   { value: "50+", label: "Team Members" },
   { value: "12+", label: "Countries Served" },
 ];

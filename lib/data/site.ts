@@ -53,7 +53,7 @@ export const socialExtended = {
 export const companyStats = [
   { value: "68+", label: "Projects completed" },
   { value: "20+", label: "Team members" },
-  { value: "5+", label: "Years experience" },
+  { value: "12+", label: "Countries served" },
   { value: "24/7", label: "Support" },
 ] as const;
 
