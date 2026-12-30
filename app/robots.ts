@@ -7,13 +7,18 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: [
           "Googlebot",
+          "Google-Extended",
           "Bingbot",
           "OAI-SearchBot",
           "ChatGPT-User",
           "GPTBot",
           "PerplexityBot",
+          "Perplexity-User",
           "ClaudeBot",
           "Claude-SearchBot",
+          "Claude-User",
+          "Applebot-Extended",
+          "DuckAssistBot",
         ],
         allow: "/",
         disallow: ["/api/"],

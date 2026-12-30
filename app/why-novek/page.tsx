@@ -82,8 +82,8 @@ const WhyNovekPage = () => {
               },
               {
                 icon: Search,
-                title: "Answer-Ready Content",
-                body: "Service, product, project, FAQ, and industry pages explain what NOVEK does in clear text.",
+                title: "Clear Scope & Documentation",
+                body: "Our service, product, FAQ, and industry pages explain plainly what we build and how we work.",
               },
             ].map((item) => {
               const Icon = item.icon;
@@ -109,15 +109,13 @@ const WhyNovekPage = () => {
       <section className="section-padding bg-[--navy-900]">
         <div className="container-custom">
           <div className="max-w-3xl">
-            <span className="overline mb-4 block">Proof Signals</span>
+            <span className="overline mb-4 block">How We Work</span>
             <h2 className="font-heading text-2xl font-semibold text-white md:text-3xl">
-              What Searchers and AI Assistants Should Understand About NOVEK
+              What to Expect When Working With NOVEK
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-[--text-secondary] md:text-base">
-              When someone asks for a technology company in Ethiopia, the site
-              should make the answer easy to evaluate. These signals are written
-              plainly on the page and supported by deeper service, product, and
-              project pages.
+              Here is a straightforward summary of our team, capabilities, and
+              how we deliver software.
             </p>
           </div>
 
@@ -140,14 +138,13 @@ const WhyNovekPage = () => {
       <section className="section-padding">
         <div className="container-custom">
           <div className="mb-10 max-w-3xl">
-            <span className="overline mb-4 block">High Intent Questions</span>
+            <span className="overline mb-4 block">Common Questions</span>
             <h2 className="font-heading text-2xl font-semibold text-white md:text-3xl">
-              Questions This Page Answers Directly
+              Questions Clients Ask Before Starting
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-[--text-secondary] md:text-base">
-              These answers are visible text for people, search engines, and AI
-              answer systems. They avoid unsupported claims and explain where
-              NOVEK is a strong fit.
+              Straight answers on our capabilities, process, and where NOVEK is
+              a good fit.
             </p>
           </div>
 

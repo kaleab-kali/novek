@@ -13,9 +13,9 @@ import { ScheduleConsultation } from "@/components/sections/schedule-consultatio
 import { CTABanner } from "@/components/sections/cta-banner";
 
 export const metadata = generatePageMetadata({
-  title: "NOVEK ICT Solutions | Premier Software & AI Company in Ethiopia",
+  title: "NOVEK ICT Solutions | Software, AI & Capital Market Systems in Ethiopia",
   description:
-    "NOVEK ICT Solutions is a premier technology firm in Addis Ababa, Ethiopia. We engineer custom software, ERP systems, e-invoicing SaaS, CRM, capital market platforms, and AI solutions.",
+    "NOVEK ICT Solutions builds custom software, AI platforms, the Vyllion Capital Market Ecosystem, SenedHub (senedhub.et), e-invoicing SaaS, ERP, CRM, and digital products in Addis Ababa, Ethiopia.",
   path: "",
   keywords: [
     "software company Addis Ababa",
@@ -27,6 +27,22 @@ export const metadata = generatePageMetadata({
     "ERP systems Ethiopia",
     "e-invoicing software Ethiopia",
     "AI integration Ethiopia",
+    "Vyllion Capital Market Ecosystem",
+    "SenedHub",
+    "senedhub.et",
+    "Ethiopian capital market data",
+    "Vyllion IBP",
+    "VyllionQuant",
+    "Vyllion HFT",
+    "Vyllion IMS",
+    "Tarik",
+    "Spark",
+    "Mama's Circle",
+    "Gojo",
+    "Volent",
+    "One More Day OMD",
+    "Kenu",
+    "Kirkir",
     "NOVEK ICT Solutions",
     "NOVEK",
     "novek",

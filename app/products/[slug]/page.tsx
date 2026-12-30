@@ -19,21 +19,55 @@ interface PageProps {
 export const generateStaticParams = () =>
   products.map((p) => ({ slug: p.slug }));
 
+const EXTRA_PRODUCT_KEYWORDS: Record<string, string[]> = {
+  senedhub: [
+    "senedhub.et",
+    "SenedHub Ethiopia",
+    "Ethiopian capital market data",
+    "Ethiopian Securities Exchange data",
+    "Ethiopian financial disclosures",
+    "Vyllion SenedHub",
+  ],
+  "vyllion-capital-market-ecosystem": [
+    "Vyllion",
+    "Vyllion IBP",
+    "VyllionQuant",
+    "Vyllion HFT",
+    "Vyllion OS",
+    "Vyllion Cyber",
+    "Vyllion Crowdfund",
+    "VyllionTerminal",
+    "Vyllion IMS",
+    "Vyllion AI",
+    "Vyllion Wallet",
+    "Vyllion Valuation",
+    "Vyllion Escrow",
+    "SenedHub",
+    "senedhub.et",
+    "investment and portfolio management system Ethiopia",
+  ],
+};
+
+const PRODUCT_EXTERNAL_URLS: Record<string, string> = {
+  senedhub: "https://senedhub.et",
+};
+
 export const generateMetadata = async ({
   params,
 }: PageProps): Promise<Metadata> => {
   const { slug } = await params;
   const product = products.find((p) => p.slug === slug);
   if (!product) return {};
-  const metaDescription = `${product.name} by NOVEK ICT Solutions. ${product.tagline}. ${product.description.slice(0, 110)}...`;
+  const metaDescription = `${product.name} by NOVEK ICT Solutions. ${product.tagline} ${product.shortDescription}`.slice(0, 160);
   return generatePageMetadata({
-    title: `${product.name} | Software in Ethiopia`,
+    title: `${product.name} | NOVEK ICT Solutions`,
     description: metaDescription,
     path: `/products/${product.slug}`,
     keywords: [
       product.name,
       `${product.name} Ethiopia`,
       "NOVEK ICT Solutions",
+      ...(EXTRA_PRODUCT_KEYWORDS[product.slug] || []),
       ...product.techStack,
     ],
   });
@@ -44,6 +78,7 @@ const ProductDetailPage = async ({ params }: PageProps) => {
   const product = products.find((p) => p.slug === slug);
   if (!product) notFound();
 
+  const externalUrl = PRODUCT_EXTERNAL_URLS[product.slug];
   const structuredData = [
     breadcrumbJsonLd([
       { name: "Home", href: "/" },
@@ -56,10 +91,13 @@ const ProductDetailPage = async ({ params }: PageProps) => {
       name: product.name,
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web",
-      description: product.shortDescription,
+      description: product.description,
       url: `${siteConfig.url}/products/${product.slug}`,
+      mainEntityOfPage: `${siteConfig.url}/products/${product.slug}`,
+      ...(externalUrl ? { sameAs: [externalUrl] } : {}),
       provider: {
         "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
         name: siteConfig.name,
         url: siteConfig.url,
       },

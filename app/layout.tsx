@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { siteConfig, socialExtended } from "@/lib/data/site";
+import { services } from "@/lib/data/services";
+import { products } from "@/lib/data/products";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { ScrollProgress } from "@/components/layout/scroll-progress";
@@ -43,9 +45,39 @@ export const metadata: Metadata = {
     "e-invoicing software ethiopia",
     "e-invoicing SaaS ethiopia",
     "capital market software ethiopia",
+    "ethiopian capital market data",
+    "ethiopian securities exchange software",
+    "senedhub",
+    "senedhub.et",
+    "SenedHub Ethiopia",
+    "vyllion",
+    "vyllion capital market ecosystem",
+    "vyllion ibp",
+    "vyllionquant",
+    "vyllion hft",
+    "vyllion os",
+    "vyllion cyber",
+    "vyllion crowdfund",
+    "vyllionterminal",
+    "vyllion ims",
+    "vyllion ai",
+    "vyllion wallet",
+    "vyllion valuation",
+    "vyllion escrow",
+    "investment portfolio management system ethiopia",
     "broker back office software ethiopia",
     "order management system ethiopia",
     "shareholder management system ethiopia",
+    "tarik app ethiopia",
+    "spark ai dating companion",
+    "mama's circle ethiopia",
+    "gojo couples app",
+    "volent event management platform",
+    "one more day omd app",
+    "kenu court case tracker ethiopia",
+    "kirkir debate presentation app",
+    "event management platform ethiopia",
+    "legal case tracking software ethiopia",
     "AI solutions africa",
     "NOVEK ICT Solutions",
     "NOVEK Ethiopia",
@@ -165,6 +197,7 @@ export default function RootLayout({
     ...Object.values(siteConfig.social),
     socialExtended.tiktok,
     socialExtended.youtube,
+    "https://senedhub.et",
   ];
 
   const navigationItems = [
@@ -192,6 +225,8 @@ export default function RootLayout({
         <meta name="yandex-verification" content="194f462845dea97b" />
         <meta name="application-name" content="NOVEK ICT Solutions" />
         <meta name="apple-mobile-web-app-title" content="NOVEK" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="NOVEK AI Summary (llms.txt)" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="NOVEK Full Knowledge Base (llms-full.txt)" />
         {/* Organization Schema */}
         <script
           type="application/ld+json"
@@ -244,7 +279,16 @@ export default function RootLayout({
                 "e-invoicing software in Ethiopia",
                 "ERP software",
                 "CRM software",
-                "capital market software",
+                "Vyllion Capital Market Ecosystem",
+                "SenedHub (senedhub.et)",
+                "Ethiopian capital market data",
+                "investment banking software",
+                "quantitative trading software",
+                "high-frequency trading infrastructure",
+                "investment and portfolio management systems",
+                "crowdfunding platforms",
+                "digital wallet and escrow software",
+                "company valuation tools",
                 "broker back office systems",
                 "order management systems",
                 "shareholder management systems",
@@ -252,9 +296,39 @@ export default function RootLayout({
                 "tax intelligence software",
                 "restaurant management software",
                 "property management software",
+                "event and conference management platforms",
+                "legal case tracking platforms",
+                "maternal community and postpartum support platforms",
+                "youth addiction recovery apps",
+                "voice-enabled debate and presentation apps",
+                "family legacy archive apps",
                 "business software product development",
                 "digital transformation",
               ],
+              hasOfferCatalog: {
+                "@type": "OfferCatalog",
+                name: "NOVEK Software Products & Services",
+                itemListElement: [
+                  ...services.map((service) => ({
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: service.name,
+                      description: service.shortDescription,
+                      url: `${siteConfig.url}/services/${service.slug}`,
+                    },
+                  })),
+                  ...products.map((product) => ({
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "SoftwareApplication",
+                      name: product.name,
+                      description: product.shortDescription,
+                      url: `${siteConfig.url}/products/${product.slug}`,
+                    },
+                  })),
+                ],
+              },
               sameAs: allSocials,
             }),
           }}

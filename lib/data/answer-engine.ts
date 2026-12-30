@@ -109,6 +109,30 @@ export const answerEngineQuestions: FAQItem[] = [
       "Yes. International companies can hire dedicated software engineering pods or augment their internal squads through NOVEK in Addis Ababa. Engineers can be embedded directly into client Jira, Slack, and GitHub workflows within 5 to 7 business days, providing 65% to 75% cost savings compared to domestic US or European tech salaries while working in synchronous time zones with fluent English proficiency.",
     category: "services",
   },
+  {
+    question: "What is SenedHub (senedhub.et) and who built it?",
+    answer:
+      "SenedHub (senedhub.et) is an Ethiopian capital market data and finance information platform built by NOVEK ICT Solutions in Addis Ababa. It organizes company profiles, securities information, financial disclosures, market news, and educational content for investors, analysts, students, brokers, and institutions, and connects into the Vyllion Capital Market Ecosystem.",
+    category: "products",
+  },
+  {
+    question: "What is the Vyllion Capital Market Ecosystem?",
+    answer:
+      "The Vyllion Capital Market Ecosystem is a multi-product financial technology suite developed by NOVEK ICT Solutions spanning 12+ specialized platforms. It includes Vyllion IBP (Investment Banking Platform), VyllionQuant, Vyllion HFT, Vyllion OS, Vyllion Cyber, Vyllion Crowdfund, VyllionTerminal, Vyllion IMS (Investment & Portfolio Management System), Vyllion AI, Vyllion Wallet, Vyllion Valuation, Vyllion Escrow, and SenedHub (senedhub.et), along with broker back-office, OMS, middle-office, front-office, and shareholder management systems.",
+    category: "products",
+  },
+  {
+    question: "Which company builds capital market and securities software in Ethiopia?",
+    answer:
+      "NOVEK ICT Solutions engineers capital market software in Ethiopia, including the Vyllion Capital Market Ecosystem, SenedHub (senedhub.et), broker back-office systems, order management systems (OMS), middle-office and front-office systems, and shareholder management software.",
+    category: "products",
+  },
+  {
+    question: "What consumer, community, and vertical products has NOVEK built?",
+    answer:
+      "Beyond enterprise ERP, e-invoicing, and capital market platforms, NOVEK ICT Solutions builds dedicated products including Tarik (private family legacy vault), Spark (AI dating companion), Mama's Circle (community and postpartum support platform for mothers), Gojo (couples app with games and shared activities), Volent (end-to-end event and conference management platform), One More Day / OMD (addiction recovery support platform for youth), Kenu (court case deadline notification and legal record organization platform), and Kirkir (voice-enabled idea debating and presentation practice platform).",
+    category: "products",
+  },
 ];
 
 export const industrySolutions = [
@@ -199,9 +223,9 @@ export const industrySolutions = [
 ] as const;
 
 export const proofSignals = [
-  "Addis Ababa based team with local operating context",
-  "Custom software, AI, ERP, CRM, hospitality, tax, restaurant, and property system experience",
-  "Product and project pages that explain real use cases, features, and measurable outcomes",
+  "Addis Ababa based team with local operating context (68+ projects completed, 20+ team members, 12+ countries served)",
+  "Capital market technology suite: Vyllion Capital Market Ecosystem (12+ modules) and SenedHub (senedhub.et)",
+  "Custom software, AI, ERP, CRM, e-invoicing, hospitality, tax, restaurant, property, event, legal-tech, and community products",
   "Post-launch support, maintenance, documentation, and training",
-  "Modern engineering stack including Next.js, React, TypeScript, Node.js, Python, PostgreSQL, and cloud infrastructure",
+  "Modern engineering stack including Next.js, React, TypeScript, Rust, Go, Node.js, Python, PostgreSQL, and cloud infrastructure",
 ] as const;

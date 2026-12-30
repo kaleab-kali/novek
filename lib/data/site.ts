@@ -3,7 +3,7 @@ import type { SiteConfig } from "@/lib/types";
 export const siteConfig: SiteConfig = {
   name: "NOVEK ICT Solutions",
   description:
-    "NOVEK ICT Solutions is an Ethiopian software company based in Addis Ababa. We build e-invoicing software, ERP, CRM, capital market systems, tax intelligence software, hospitality platforms, AI products, and custom business systems for organizations across Africa.",
+    "NOVEK ICT Solutions is an Ethiopian software engineering and AI company based in Addis Ababa. We build the Vyllion Capital Market Ecosystem, SenedHub (senedhub.et), e-invoicing SaaS, ERP, CRM, hospitality platforms, AI products, event and legal-tech tools, and custom business systems.",
   url: "https://www.novek.et",
   ogImage: "/og/default-og.png",
   email: "info@novek.et",
