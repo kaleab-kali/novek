@@ -280,4 +280,68 @@ Shipping products across enterprise finance, civic utilities, community platform
 Browse all 25 products on our [Products page](/products), or [reach out](/contact) to collaborate on a product partnership or custom build.
 `,
   },
+  {
+    slug: "how-to-choose-software-erp-mobile-app-ai-company-addis-ababa",
+    title: "How to Choose a Software, ERP, Mobile App, or AI Company in Addis Ababa",
+    excerpt:
+      "A practical buyer checklist for Ethiopian businesses evaluating software houses, ERP implementers, mobile app developers, web agencies, and AI automation teams in Addis Ababa — including code ownership, Telebirr/Chapa/CBE Birr integration, and post-launch support.",
+    date: "2026-12-30",
+    author: "NOVEK Engineering Team",
+    category: "Guides",
+    readingTime: "7 min read",
+    image: "/og/default-og.png",
+    tags: [
+      "Best Software Company Addis Ababa",
+      "ERP System Implementation Ethiopia",
+      "Mobile App Developers Addis Ababa",
+      "Website Development Ethiopia",
+      "AI Automation Addis Ababa",
+      "Telebirr Chapa CBE Birr",
+    ],
+    content: `
+## Short Answer: What Actually Separates Strong Tech Firms in Addis Ababa
+
+When businesses search for the **best software company in Addis Ababa** — whether for **ERP system implementation**, a **mobile app**, a **website**, or **AI automation** — polished pitch decks all look similar. The difference shows up six months after launch when you need a tax update, a payment reconciliation fix, or a new feature without paying ransom for your own codebase.
+
+Evaluate every vendor against five non-negotiables: **full source-code ownership**, **real production architecture**, **local payment & tax readiness**, **clear SLA support**, and **honest scoping**.
+
+---
+
+## Matching the Right Provider to Your Project Type
+
+| What You Need | Questions to Ask Before Signing | Red Flags |
+| --- | --- | --- |
+| **ERP System Implementation** | Can they handle VAT (15%), withholding tax, Ethiopian Calendar, and e-invoicing workflows? Will staff be trained? | Pushing one rigid template without mapping procurement, inventory, or accounting first |
+| **Mobile App Development (Android/iOS)** | Do they handle offline states, low-bandwidth sync, push notifications, and store releases (Google Play / App Store)? | Quotes that skip backend APIs, testing, or post-launch OS updates |
+| **Website Design & Development** | Is the site server-rendered, fast on mobile networks, and built with proper SEO and analytics? | Slow bloated templates with no clear CMS or source handover |
+| **Local Payment Integrations** | Have they cleanly integrated **Telebirr, Chapa, CBE Birr**, and bank transfer reconciliation with webhook verification and retry handling? | Trusting frontend redirect callbacks instead of verified server webhooks |
+| **AI Automation & Integration** | Does AI link to real internal records with human review, permissions, and audit logs? | Demoing a generic chatbot without addressing accuracy, privacy, or data access |
+
+---
+
+## Questions Every Ethiopian Business Should Put in Writing
+
+1. **Who owns the Git repository, cloud account, and domain?** They must be registered in your company's name from day one.
+2. **What happens when an engineer leaves the vendor?** Require documented APIs, database migrations, deployment scripts, and clean code structure.
+3. **How are changes and extra scope priced?** Fixed milestones for clear deliverables; written change requests for new ideas so budgets do not drift.
+4. **What does post-launch maintenance cover?** Clarify bug-fix warranty, response times, server backups, security updates, and monthly support cost upfront.
+5. **Can we test them small first?** Start with a discovery sprint or small paid milestone before committing to a full-year enterprise rollout.
+
+---
+
+## Local Context Saves Months
+
+Software built for Ethiopia has practical edge cases that generic offshore templates miss: mixed Amharic and English interfaces, Ethiopian Calendar reporting alongside Gregorian dates, intermittent branch internet, import/export documentation, TIN checks, and mobile-first customer behavior.
+
+A local engineering partner in Addis Ababa combines direct in-person workshops with modern software engineering standards — saving costly rework after launch.
+
+---
+
+## Working With NOVEK ICT Solutions
+
+Based in Addis Ababa (**4th Floor, Lem Hotel Building, Megnagna**), NOVEK builds custom software, **ERP systems**, **e-invoicing SaaS**, **mobile apps**, **high-speed websites**, **AI/ML solutions**, and capital market platforms (**Vyllion** and **[SenedHub](https://senedhub.et)**) — alongside **software outsourcing, BPO, and call center teams** for international companies.
+
+[Explore our services](/services), check our [25 products](/products), or [contact our team](/contact) to scope your project.
+`,
+  },
 ];
