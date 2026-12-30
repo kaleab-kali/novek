@@ -4,8 +4,32 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { products } from "@/lib/data/products";
 
+const FLAGSHIP_SLUGS = [
+  "vyllion-capital-market-ecosystem",
+  "senedhub",
+  "e-invoicing-saas",
+  "novek-erp",
+] as const;
+
+const OTHER_FEATURED_SLUGS = [
+  "digital-family-legacy",
+  "ai-dating-companion",
+  "mamas-circle",
+  "gojo",
+  "volent",
+  "one-more-day-omd",
+  "kenu",
+  "kirkir",
+] as const;
+
 export function ProductsShowcase() {
-  const displayed = products.slice(0, 4);
+  const flagships = FLAGSHIP_SLUGS.map((slug) =>
+    products.find((p) => p.slug === slug),
+  ).filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+  const others = OTHER_FEATURED_SLUGS.map((slug) =>
+    products.find((p) => p.slug === slug),
+  ).filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <section className="py-12 sm:py-16 md:py-20">
@@ -14,11 +38,11 @@ export function ProductsShowcase() {
           Product platforms
         </h2>
         <p className="mt-2 text-[#9A9590]">
-          Software we build, ship, and support for serious operations.
+          Enterprise platforms, capital market systems, and consumer apps built and supported by NOVEK ICT Solutions.
         </p>
 
         <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
-          {displayed.map((product) => (
+          {flagships.map((product) => (
             <Link
               key={product.slug}
               href={`/products/${product.slug}`}
@@ -36,6 +60,20 @@ export function ProductsShowcase() {
             </Link>
           ))}
         </div>
+
+        {others.length > 0 && (
+          <div className="mt-6 flex flex-wrap gap-2">
+            {others.map((product) => (
+              <Link
+                key={product.slug}
+                href={`/products/${product.slug}`}
+                className="rounded-full border border-white/[0.08] bg-[#0D1527]/70 px-3.5 py-1.5 text-xs text-[#9A9590] transition-colors hover:border-[#C9A96E]/40 hover:text-[#E8E4DC]"
+              >
+                {product.name}
+              </Link>
+            ))}
+          </div>
+        )}
 
         <div className="mt-8">
           <Link

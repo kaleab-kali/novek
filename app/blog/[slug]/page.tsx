@@ -1050,6 +1050,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       },
       publisher: {
         "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
         name: siteConfig.name,
         logo: {
           "@type": "ImageObject",

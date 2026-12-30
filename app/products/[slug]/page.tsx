@@ -10,7 +10,7 @@ import {
 import { products } from "@/lib/data/products";
 import { siteConfig } from "@/lib/data/site";
 import { FAQAccordion } from "@/components/shared/faq-accordion";
-import { ArrowRight, ChevronRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ChevronRight, CheckCircle2, ExternalLink } from "lucide-react";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -51,6 +51,22 @@ const EXTRA_PRODUCT_KEYWORDS: Record<string, string[]> = {
 const PRODUCT_EXTERNAL_URLS: Record<string, string> = {
   senedhub: "https://senedhub.et",
 };
+
+const VYLLION_MODULES = [
+  { name: "Vyllion IBP", role: "Investment Banking Platform for deal workflows and capital raising" },
+  { name: "VyllionQuant", role: "Quantitative research, strategy modeling, and market analytics" },
+  { name: "Vyllion HFT", role: "Low-latency, high-frequency trading execution infrastructure" },
+  { name: "Vyllion OS", role: "Unified operating environment for capital market teams" },
+  { name: "Vyllion Cyber", role: "Cybersecurity monitoring and infrastructure protection" },
+  { name: "Vyllion Crowdfund", role: "Crowdfunding and structured investor participation platform" },
+  { name: "VyllionTerminal", role: "Market terminal and analytics workspace" },
+  { name: "Vyllion IMS", role: "Investment and Portfolio Management System" },
+  { name: "Vyllion AI", role: "AI layer for market analysis, workflows, and decision support" },
+  { name: "Vyllion Wallet", role: "Digital wallet and settlement account layer" },
+  { name: "Vyllion Valuation", role: "Asset and company valuation software" },
+  { name: "Vyllion Escrow", role: "Escrow management and transaction protection" },
+  { name: "SenedHub", role: "Capital market data and disclosures hub (senedhub.et)" },
+] as const;
 
 export const generateMetadata = async ({
   params,
@@ -156,9 +172,62 @@ const ProductDetailPage = async ({ params }: PageProps) => {
             <p className="text-base leading-relaxed text-[--text-secondary] md:text-lg">
               {product.description}
             </p>
+            <div className="mt-6 flex flex-wrap items-center gap-4 text-xs text-[--text-tertiary]">
+              <span>Built by {siteConfig.name} &middot; Addis Ababa, Ethiopia</span>
+              {externalUrl && (
+                <a
+                  href={externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[--gold]/40 bg-[--gold]/10 px-3.5 py-2 text-xs font-medium text-[--gold] transition-colors hover:bg-[--gold] hover:text-[#0A0F1E]"
+                >
+                  Visit {externalUrl.replace("https://", "")}
+                  <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </section>
+
+      {product.slug === "vyllion-capital-market-ecosystem" && (
+        <section className="section-padding pt-0">
+          <div className="container-custom">
+            <h2 className="mb-6 font-heading text-2xl font-semibold text-white md:text-3xl">
+              Ecosystem Modules
+            </h2>
+            <div className="overflow-x-auto rounded-xl border border-white/[0.08] bg-[#0D1527]">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-white/[0.08] text-xs uppercase tracking-wider text-[--gold]">
+                  <tr>
+                    <th className="px-5 py-3.5 font-medium">Module</th>
+                    <th className="px-5 py-3.5 font-medium">Primary Purpose</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/[0.06] text-[--text-secondary]">
+                  {VYLLION_MODULES.map((mod) => (
+                    <tr key={mod.name}>
+                      <td className="whitespace-nowrap px-5 py-3 font-medium text-white">
+                        {mod.name === "SenedHub" ? (
+                          <Link
+                            href="/products/senedhub"
+                            className="text-[--gold] hover:underline"
+                          >
+                            {mod.name}
+                          </Link>
+                        ) : (
+                          mod.name
+                        )}
+                      </td>
+                      <td className="px-5 py-3">{mod.role}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Features */}
       <section className="section-padding bg-[--navy-900]">
