@@ -6,15 +6,15 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Calendar, ShieldCheck, Activity, Cpu } from "lucide-react";
 
-const CLIENTS = [
-  "Ethiopian Airlines",
-  "Dashen Bank",
-  "Kuriftu Resort",
-  "Ethio Telecom",
-  "Awash Bank",
-  "Sheraton Addis",
-  "Yod Abyssinia",
-  "Zemen Bank",
+const CAPABILITIES = [
+  "Custom Software",
+  "E-Invoicing SaaS",
+  "Enterprise ERP",
+  "Capital Markets",
+  "AI Integration",
+  "CRM Platforms",
+  "Hospitality Systems",
+  "Software Outsourcing",
 ] as const;
 
 export const Hero = React.memo(() => {
@@ -129,17 +129,17 @@ export const Hero = React.memo(() => {
             >
               <div className="flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#C9A96E]" />
-                <span className="text-[#C9A96E]">500+</span> Deployments
+                <span className="text-[#C9A96E]">68+</span> Projects
               </div>
               <span className="text-white/[0.1]">&bull;</span>
               <div className="flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                <span className="text-emerald-400">ERCA</span> Certified
+                <span className="text-emerald-400">100%</span> Code Ownership
               </div>
               <span className="text-white/[0.1]">&bull;</span>
               <div className="flex items-center gap-1.5">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#5B8DEF]" />
-                <span className="text-[#5B8DEF]">99.99%</span> Uptime
+                <span className="text-[#5B8DEF]">24/7</span> Support
               </div>
             </motion.div>
           </div>
@@ -261,7 +261,7 @@ export const Hero = React.memo(() => {
             </span>
           </div>
           <span className="text-[10px] font-medium text-[#6B6560]">
-            18 Enterprise Products &middot; 6 Core Practices
+            25 Products &middot; 6 Core Practices
           </span>
         </div>
 
@@ -270,7 +270,7 @@ export const Hero = React.memo(() => {
             className="flex animate-marquee"
             style={{ "--marquee-duration": "26s" } as React.CSSProperties}
           >
-            {[...CLIENTS, ...CLIENTS].map((name, i) => (
+            {[...CAPABILITIES, ...CAPABILITIES].map((name, i) => (
               <span
                 key={`${name}-${i}`}
                 className="mx-6 shrink-0 whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.14em] text-[#6B6560]/70 transition-colors hover:text-[#C9A96E] sm:mx-8 sm:text-[11px]"

@@ -1,18 +1,13 @@
 "use client";
 
-const METRICS = [
-  { value: "500+", label: "Projects completed" },
-  { value: "50+", label: "Team members" },
-  { value: "12+", label: "Countries served" },
-  { value: "24/7", label: "Support" },
-] as const;
+import { companyStats } from "@/lib/data/site";
 
 export function ImpactMetrics() {
   return (
     <section className="border-y border-white/[0.06] bg-[#0D1527] py-10 sm:py-12">
       <div className="container-custom">
         <div className="grid grid-cols-2 gap-8 text-center sm:grid-cols-4">
-          {METRICS.map((m) => (
+          {companyStats.map((m) => (
             <div key={m.label}>
               <p className="font-heading text-2xl font-semibold text-[#E8E4DC] sm:text-3xl">
                 {m.value}

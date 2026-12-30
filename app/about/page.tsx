@@ -4,9 +4,9 @@ import { companyStats } from "@/lib/data/site";
 import { ArrowRight } from "lucide-react";
 
 export const metadata = generatePageMetadata({
-  title: "About Us | Leading Ethiopian Software & AI Engineering Firm",
+  title: "About Us | NOVEK ICT Solutions",
   description:
-    "Learn about NOVEK ICT Solutions, based in Addis Ababa, Ethiopia. With 50+ engineers, designers, and AI specialists, we build mission-critical enterprise platforms across Africa.",
+    "Learn about NOVEK ICT Solutions in Addis Ababa, Ethiopia. A software engineering team of 20+ building custom business systems and AI tools.",
   path: "/about",
   keywords: [
     "about NOVEK",
@@ -50,12 +50,11 @@ const AboutPage = () => {
               realities. So we set out to change that.
             </p>
             <p>
-              We have grown from a small team of developers into a full-service
-              technology company with more than 50 professionals spanning
-              engineering, design, AI research, and digital strategy. We have
-              delivered over 150 projects across 12 countries, working with
-              everyone from early-stage startups to government ministries and
-              multinational enterprises.
+              We have grown from a small team of developers into a technology
+              company of 20+ professionals across engineering, design, AI, and
+              strategy. We have delivered 68+ projects across 12+ countries,
+              working with startups, growing businesses, and established
+              organizations.
             </p>
             <p>
               Our approach is rooted in listening first and building second. We
