@@ -33,13 +33,18 @@ import { siteConfig } from "@/lib/data/site";
 import { TagPill } from "@/components/shared/tag-pill";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "Best Software Outsourcing Company in Ethiopia | NOVEK ICT Solutions",
+  title: "Software Outsourcing, AI/ML, BPO & Call Center in Ethiopia | NOVEK",
   description:
-    "Partner with the best software outsourcing company in Ethiopia. Scale your engineering team with senior Next.js, Rust, Go, Python, and AI developers. Proven track record delivering for clients across the USA, Germany, UK, Sweden, Canada, and Dubai.",
+    "Scale with NOVEK ICT Solutions in Addis Ababa, Ethiopia: dedicated software engineering, AI and machine learning engineering, software-related BPO, and call center support for the USA, Germany, UK, Sweden, Canada, and Dubai.",
   path: "/outsourcing",
   keywords: [
     "best outsourcing company in ethiopia",
     "software outsourcing company in ethiopia",
+    "BPO company in ethiopia",
+    "call center outsourcing ethiopia",
+    "customer support outsourcing ethiopia",
+    "AI engineering ethiopia",
+    "machine learning engineering ethiopia",
     "hire developers in ethiopia",
     "offshore software development addis ababa",
     "dedicated development teams ethiopia",
@@ -279,9 +284,9 @@ export default function OutsourcingPage() {
         name: siteConfig.name,
         url: siteConfig.url,
       },
-      serviceType: "Software Outsourcing",
+      serviceType: "Software Outsourcing, AI/ML Engineering, BPO & Call Center",
       description:
-        "Top-rated software outsourcing company in Ethiopia. Dedicated engineering pods, staff augmentation, and custom software development for clients in the USA, Germany, UK, Sweden, Canada, and Dubai.",
+        "Software outsourcing, AI and machine learning engineering, software-related BPO, and call center operations from Addis Ababa, Ethiopia for clients in the USA, Germany, UK, Sweden, Canada, and Dubai.",
       areaServed: [
         { "@type": "Country", name: "United States" },
         { "@type": "Country", name: "Germany" },
@@ -319,16 +324,16 @@ export default function OutsourcingPage() {
             <div className="mx-auto max-w-4xl text-center">
               <div className="inline-flex items-center gap-2 rounded-full border border-[--gold]/30 bg-[--gold]/10 px-4 py-1.5 text-xs font-mono text-[--gold] mb-6">
                 <Globe2 className="h-3.5 w-3.5" />
-                <span>GLOBAL SOFTWARE OUTSOURCING · ADDIS ABABA, ETHIOPIA</span>
+                <span>SOFTWARE, AI/ML, BPO &amp; CALL CENTER · ADDIS ABABA, ETHIOPIA</span>
               </div>
 
               <h1 className="font-heading text-3xl font-semibold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15]">
-                The Best Software Outsourcing Company in Ethiopia
+                Software Outsourcing, AI/ML &amp; BPO From Ethiopia
               </h1>
 
               <p className="mt-6 text-base leading-relaxed text-[--text-secondary] sm:text-lg md:text-xl max-w-3xl mx-auto">
-                Scale your engineering velocity with battle-tested senior developers. Proven client delivery across the{" "}
-                <strong className="text-white">USA, Germany, UK, Sweden, Canada, and Dubai</strong> with seamless time zone alignment, fluent English communication, and zero recruitment friction.
+                Dedicated software engineering, AI and machine learning engineering, software-related BPO, and call center support for companies across the{" "}
+                <strong className="text-white">USA, Germany, UK, Sweden, Canada, and Dubai</strong> with UTC+3 time-zone overlap and fluent English communication.
               </p>
 
               {/* Dual Action CTAs */}
@@ -449,6 +454,61 @@ export default function OutsourcingPage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 4 Core Outsourcing Capabilities */}
+        <section className="section-padding pb-0">
+          <div className="container-custom">
+            <div className="mx-auto max-w-3xl text-center mb-12">
+              <span className="overline mb-3 block text-[--gold]">What We Deliver</span>
+              <h2 className="font-heading text-2xl font-semibold text-white sm:text-3xl md:text-4xl">
+                Software, AI/ML, BPO, and Call Center Teams
+              </h2>
+            </div>
+
+            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+              {[
+                {
+                  icon: Code2,
+                  title: "Software Engineering",
+                  body: "Dedicated full-stack squads and senior engineers across Next.js, TypeScript, Node.js, Go, Rust, Python, React Native, and cloud infrastructure.",
+                },
+                {
+                  icon: Sparkles,
+                  title: "AI & Machine Learning",
+                  body: "LLM and RAG systems, document extraction, NLP, predictive models, data pipelines, evaluation, and production ML deployment.",
+                },
+                {
+                  icon: Layers,
+                  title: "Software-Related BPO",
+                  body: "Data operations, QA testing, catalog and document digitization, finance/back-office prep, and managed operational workflows inside your tools.",
+                },
+                {
+                  icon: MessageSquare,
+                  title: "Call Center & Support",
+                  body: "Inbound and outbound call center teams, Tier-1/Tier-2 technical helpdesk, live chat, and email support in English and Amharic during European and global hours.",
+                },
+              ].map((cap) => {
+                const Icon = cap.icon;
+                return (
+                  <div
+                    key={cap.title}
+                    className="rounded-xl border border-white/[0.06] bg-[#0D1527] p-6"
+                  >
+                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-[--gold]/10 text-[--gold]">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <h3 className="font-heading text-base font-semibold text-white mb-2">
+                      {cap.title}
+                    </h3>
+                    <p className="text-xs leading-relaxed text-[--text-secondary]">
+                      {cap.body}
+                    </p>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>

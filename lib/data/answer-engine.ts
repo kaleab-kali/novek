@@ -110,6 +110,12 @@ export const answerEngineQuestions: FAQItem[] = [
     category: "services",
   },
   {
+    question: "Does NOVEK offer BPO, call center, AI engineering, and machine learning services in Ethiopia?",
+    answer:
+      "Yes. Alongside software engineering and product development, NOVEK ICT Solutions provides AI and machine learning engineering (LLM/RAG systems, NLP, predictive modeling, automation pipelines), software-related BPO (data operations, QA testing, back-office and finance operations support), and call center services (inbound/outbound support, technical helpdesk, ticket triage, live chat, and email support in English and Amharic) with UTC+3 time-zone overlap for European, UK, Gulf, and North American clients.",
+    category: "services",
+  },
+  {
     question: "What is SenedHub (senedhub.et) and who built it?",
     answer:
       "SenedHub (senedhub.et) is an Ethiopian capital market data and finance information platform built by NOVEK ICT Solutions in Addis Ababa. It organizes company profiles, securities information, financial disclosures, market news, and educational content for investors, analysts, students, brokers, and institutions, and connects into the Vyllion Capital Market Ecosystem.",
