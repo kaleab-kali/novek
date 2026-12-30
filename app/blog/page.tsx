@@ -6,9 +6,9 @@ import { BlogCard } from "@/components/shared/blog-card";
 import { siteConfig } from "@/lib/data/site";
 
 export const metadata = generatePageMetadata({
-  title: "Blog & Insights | ERP, E-Invoicing & Software Outsourcing in Ethiopia",
+  title: "Blog & Insights | E-Invoicing, Capital Markets, AI-Native ERP & BPO in Ethiopia",
   description:
-    "Explore in-depth articles on ERP systems (Odoo, ERPNext, Custom, SAP), Ethiopian MOR e-invoicing SaaS compliance, and why global tech companies outsource software to Ethiopia.",
+    "In-depth business and engineering articles on e-invoicing ROI and architecture in Ethiopia, Vyllion & SenedHub capital market systems, AI-native ERP research, and European software outsourcing & BPO.",
   path: "/blog",
 });
 
@@ -57,7 +57,7 @@ export default function BlogPage() {
                 Engineering & Enterprise Insights
               </h1>
               <p className="mt-4 text-base leading-relaxed text-[--text-secondary] md:text-lg">
-                Practical guides, architecture comparisons, and regulatory breakdowns on ERP systems, MOR e-invoicing compliance, and global software outsourcing from Ethiopia.
+                Practical guides, architecture breakdowns, and R&amp;D notes on e-invoicing, capital market infrastructure, AI-native ERP, European software outsourcing &amp; BPO, and NOVEK products.
               </p>
             </div>
 
@@ -68,8 +68,8 @@ export default function BlogPage() {
                   <BookOpen className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-heading text-base font-semibold text-white">ERP Systems</p>
-                  <p className="text-xs text-[--text-secondary]">Odoo, ERPNext, Custom, SAP</p>
+                  <p className="font-heading text-base font-semibold text-white">Capital Markets</p>
+                  <p className="text-xs text-[--text-secondary]">Vyllion, SenedHub, OMS &amp; Risk</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -77,8 +77,8 @@ export default function BlogPage() {
                   <Sparkles className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-heading text-base font-semibold text-white">E-Invoicing SaaS</p>
-                  <p className="text-xs text-[--text-secondary]">MOR Tax Compliance & SRM</p>
+                  <p className="font-heading text-base font-semibold text-white">E-Invoicing &amp; AI ERP</p>
+                  <p className="text-xs text-[--text-secondary]">ROI, APIs, Audits &amp; R&amp;D</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -86,8 +86,8 @@ export default function BlogPage() {
                   <Globe2 className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-heading text-base font-semibold text-white">Global Outsourcing</p>
-                  <p className="text-xs text-[--text-secondary]">USA, Europe, UAE Delivery</p>
+                  <p className="font-heading text-base font-semibold text-white">Outsourcing &amp; BPO</p>
+                  <p className="text-xs text-[--text-secondary]">European &amp; Global Delivery</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -95,8 +95,8 @@ export default function BlogPage() {
                   <ArrowRight className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="font-heading text-base font-semibold text-white">Architecture</p>
-                  <p className="text-xs text-[--text-secondary]">Rust, Next.js, Go, Python</p>
+                  <p className="font-heading text-base font-semibold text-white">Products</p>
+                  <p className="text-xs text-[--text-secondary]">Volent, Kenu, Tarik, Kirkir</p>
                 </div>
               </div>
             </div>

@@ -32,6 +32,7 @@ import {
 import { blogPosts } from "@/lib/data/blog";
 import { siteConfig } from "@/lib/data/site";
 import { TagPill } from "@/components/shared/tag-pill";
+import { ArticleContent } from "@/components/shared/article-content";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -1141,9 +1142,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           {isEInvoicingPost && <EInvoicingContent />}
           {isOutsourcingPost && <OutsourcingGuideContent />}
           {!isErpPost && !isEInvoicingPost && !isOutsourcingPost && (
-            <div className="rounded-xl border border-white/[0.06] bg-[#0D1527] p-8 whitespace-pre-line text-sm leading-relaxed text-[--text-secondary]">
-              {post.content}
-            </div>
+            <ArticleContent content={post.content} />
           )}
 
           {/* Tags */}

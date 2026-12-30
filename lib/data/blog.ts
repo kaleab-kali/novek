@@ -1,6 +1,12 @@
 import type { BlogPost } from "@/lib/types";
+import { eInvoicingArticles } from "@/lib/data/articles/einvoicing";
+import { capitalMarketArticles } from "@/lib/data/articles/capital-markets";
+import { strategyArticles } from "@/lib/data/articles/strategy";
 
 export const blogPosts: BlogPost[] = [
+  ...strategyArticles,
+  ...capitalMarketArticles,
+  ...eInvoicingArticles,
   {
     slug: "erp-systems-ethiopia-odoo-erpnext-custom-sap",
     title: "ERP Systems in Ethiopia: Comparing Odoo, ERPNext, Custom ERP, and SAP",
