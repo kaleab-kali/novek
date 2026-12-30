@@ -27,11 +27,10 @@ export const generateMetadata = async ({
 
   return generatePageMetadata({
     title: `${project.name} Case Study | ${project.industry} Software`,
-    description: `${project.name} case study by NOVEK ICT Solutions for ${project.client}. ${project.shortDescription}`,
+    description: `${project.name} case study by NOVEK ICT Solutions (${project.industry}). ${project.shortDescription}`,
     path: `/projects/${project.slug}`,
     keywords: [
       project.name,
-      project.client,
       project.industry,
       "software case study Ethiopia",
       ...project.tags,
@@ -106,15 +105,7 @@ const ProjectDetailPage = async ({ params }: PageProps) => {
             </p>
           </div>
 
-          <div className="mt-10 grid gap-4 rounded-xl border border-white/[0.06] bg-[#0D1527] p-6 sm:grid-cols-3">
-            <div>
-              <p className="text-xs uppercase tracking-wider text-[--text-tertiary]">
-                Client
-              </p>
-              <p className="mt-2 font-heading text-lg font-semibold text-white">
-                {project.client}
-              </p>
-            </div>
+          <div className="mt-10 grid gap-4 rounded-xl border border-white/[0.06] bg-[#0D1527] p-6 sm:grid-cols-2">
             <div>
               <p className="text-xs uppercase tracking-wider text-[--text-tertiary]">
                 Industry

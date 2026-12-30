@@ -21,6 +21,16 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/projects/hospitality-management-kuriftu",
+        destination: "https://www.novek.et/projects/hospitality-management-platform",
+        permanent: true,
+      },
+      {
+        source: "/products/send-capital-market-data",
+        destination: "https://www.novek.et/products/senedhub",
+        permanent: true,
+      },
+      {
         source: "/products/crm-tools",
         destination: "https://www.novek.et/products/novek-crm",
         permanent: true,

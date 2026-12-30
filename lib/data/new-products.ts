@@ -202,13 +202,13 @@ export const newProducts: Product[] = [
   },
   {
     slug: "digital-family-legacy",
-    name: "Digital Family Legacy",
+    name: "Tarik (Digital Family Legacy)",
     tagline:
       "Preserve family stories, documents, photos, and memories in a private digital vault.",
     description:
-      "Digital Family Legacy is a private family archive app for preserving the people, stories, documents, photos, audio, and video that matter across generations. Families can build profiles, organize timelines, record memories, store important documents, and invite trusted relatives with controlled access. The product is built for privacy, continuity, and simple family collaboration.",
+      "Tarik is a private family legacy and archive app for preserving the people, stories, documents, photos, audio, and video that matter across generations. Families can build profiles, organize timelines, record memories, store important documents, and invite trusted relatives with controlled access. Built for privacy, continuity, and simple family collaboration.",
     shortDescription:
-      "Private family legacy app for preserving memories, documents, stories, photos, timelines, and trusted access across generations.",
+      "Tarik is a private family legacy app for preserving memories, documents, stories, photos, timelines, and trusted access across generations.",
     icon: "Heart",
     heroImage: "/images/products/digital-family-legacy.png",
     features: [
@@ -445,13 +445,13 @@ export const newProducts: Product[] = [
   },
   {
     slug: "ai-dating-companion",
-    name: "AI Dating Companion",
+    name: "Spark (AI Dating Companion)",
     tagline:
-      "Conversation coaching that helps people show up with more confidence and respect.",
+      "An AI dating companion that acts as your wingman to keep dates fun and engaging.",
     description:
-      "AI Dating Companion is a personal communication coach for people who want help preparing for dates, starting respectful conversations, reducing awkward moments, and understanding tone. The product focuses on self-awareness, confidence, consent, and healthy communication rather than manipulation. Users can practice messages, prepare date ideas, reflect after conversations, and get practical suggestions for clearer communication.",
+      "Spark is an AI dating companion platform designed to help people on a date create a more fun, comfortable, and engaging environment. Whether preparing beforehand or navigating a live conversation, Spark helps reduce awkward moments with natural conversation prompts, ideas, and coaching focused on genuine connection and respect.",
     shortDescription:
-      "AI-powered dating communication coach for conversation practice, date preparation, tone guidance, and self-awareness.",
+      "Spark is an AI dating companion platform that helps people keep dates fun, natural, and engaging.",
     icon: "MessageCircle",
     heroImage: "/images/products/ai-dating-companion.png",
     features: [
@@ -566,15 +566,16 @@ export const newProducts: Product[] = [
     ] as FAQItem[],
   },
   {
-    slug: "send-capital-market-data",
-    name: "SEND Capital Market Data",
-    tagline: "Market data and finance information for Ethiopia at send.com.et.",
+    slug: "senedhub",
+    name: "SenedHub",
+    tagline:
+      "Capital market data, disclosures, and finance intelligence for Ethiopia at senedhub.et.",
     description:
-      "SEND Capital Market Data is a finance information platform for Ethiopia. It is designed to help investors, professionals, analysts, students, and institutions find cleaner information about capital markets, companies, securities, financial news, disclosures, market education, and data sources. SEND focuses on making Ethiopian financial information easier to discover, compare, and understand.",
+      "SenedHub (senedhub.et) is a capital market data and finance information platform for Ethiopia, built by NOVEK ICT Solutions as part of the Vyllion Capital Market Ecosystem. It helps investors, analysts, students, brokers, and financial institutions discover structured information about Ethiopian capital markets, companies, securities, disclosures, financial news, and market education in one searchable platform.",
     shortDescription:
-      "Finance and capital market information platform for Ethiopia, available through send.com.et.",
+      "SenedHub (senedhub.et) is Ethiopia's capital market data and finance information platform, part of the Vyllion ecosystem.",
     icon: "LineChart",
-    heroImage: "/images/products/send-capital-market-data.png",
+    heroImage: "/images/products/senedhub.png",
     features: [
       {
         title: "Market Data Pages",
@@ -667,21 +668,27 @@ export const newProducts: Product[] = [
     ] as UseCase[],
     faq: [
       {
-        question: "What is SEND?",
+        question: "What is SenedHub (senedhub.et)?",
         answer:
-          "SEND is a finance information and capital market data platform for Ethiopia, available through send.com.et.",
+          "SenedHub is a finance information and capital market data platform for Ethiopia, available at senedhub.et. It is built by NOVEK ICT Solutions and connects into the Vyllion Capital Market Ecosystem.",
         category: "products",
       },
       {
-        question: "Is SEND investment advice?",
+        question: "Who built SenedHub?",
         answer:
-          "No. SEND is designed for information and education. Users should verify data and seek licensed advice before making financial decisions.",
+          "SenedHub is engineered and operated by NOVEK ICT Solutions in Addis Ababa, Ethiopia as part of its capital market technology suite (Vyllion).",
+        category: "products",
+      },
+      {
+        question: "Is SenedHub investment advice?",
+        answer:
+          "No. SenedHub provides structured market data, disclosures, and educational information. Users should verify data and consult licensed professionals before making investment decisions.",
         category: "support",
       },
       {
-        question: "Who is SEND built for?",
+        question: "Who is SenedHub built for?",
         answer:
-          "It is built for investors, students, analysts, professionals, institutions, and anyone researching Ethiopia's finance and capital market landscape.",
+          "It is built for investors, brokers, analysts, students, researchers, and financial institutions following Ethiopia's capital market and financial sector.",
         category: "products",
       },
     ] as FAQItem[],
@@ -1292,6 +1299,626 @@ export const newProducts: Product[] = [
         question: "Does it support dividend workflows?",
         answer:
           "Yes. It can help prepare dividend lists, track payment status, manage withholding records, and generate shareholder notices.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "vyllion-capital-market-ecosystem",
+    name: "Vyllion Capital Market Ecosystem",
+    tagline:
+      "A connected suite of 12+ capital market, trading, investment, security, and AI platforms.",
+    description:
+      "The Vyllion Capital Market Ecosystem is a multi-product financial technology suite covering investment banking, quantitative research, high-frequency trading, portfolio management, crowdfunding, valuation, escrow, digital wallets, cybersecurity, AI workflows, and market data. It brings specialized modules together under one ecosystem, including Vyllion IBP, VyllionQuant, Vyllion HFT, Vyllion OS, Vyllion Cyber, Vyllion Crowdfund, VyllionTerminal, Vyllion IMS, Vyllion AI, Vyllion Wallet, Vyllion Valuation, Vyllion Escrow, and SenedHub, plus additional modules in development.",
+    shortDescription:
+      "Capital market ecosystem of 12+ products including Vyllion IBP, VyllionQuant, Vyllion HFT, Vyllion OS, Vyllion Cyber, Vyllion Crowdfund, VyllionTerminal, Vyllion IMS, Vyllion AI, Vyllion Wallet, Vyllion Valuation, Vyllion Escrow, and SenedHub.",
+    icon: "Network",
+    heroImage: "/images/products/vyllion-ecosystem.png",
+    features: [
+      {
+        title: "Vyllion IBP & Crowdfund",
+        description:
+          "Vyllion IBP (Investment Banking Platform) and Vyllion Crowdfund support capital raising, deal workflows, and structured investor participation.",
+        icon: "Briefcase",
+      },
+      {
+        title: "VyllionQuant & Vyllion HFT",
+        description:
+          "Quantitative research, analytics, and high-frequency trading infrastructure engineered for speed, reliability, and structured market execution.",
+        icon: "Activity",
+      },
+      {
+        title: "VyllionTerminal & SenedHub",
+        description:
+          "Market terminal workspace and financial data hub SenedHub (senedhub.et) for tracking securities, disclosures, research, and market updates.",
+        icon: "Monitor",
+      },
+      {
+        title: "Vyllion IMS & Valuation",
+        description:
+          "Vyllion IMS (Investment and Portfolio Management System) paired with Vyllion Valuation tools for tracking holdings, performance, and asset pricing.",
+        icon: "LineChart",
+      },
+      {
+        title: "Vyllion OS & Vyllion AI",
+        description:
+          "Core operating platform and AI layer connecting market workflows, automation, analytics, and decision support across the ecosystem.",
+        icon: "Cpu",
+      },
+      {
+        title: "Vyllion Wallet, Escrow & Cyber",
+        description:
+          "Digital wallet flows, escrow protection for transactions, and Vyllion Cyber for security monitoring and infrastructure protection.",
+        icon: "Shield",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Pick the Modules You Need",
+        description:
+          "Adopt individual Vyllion products or connect multiple modules across trading, advisory, custody, and data workflows.",
+        icon: "Layers",
+      },
+      {
+        number: 2,
+        title: "Configure Controls & Compliance",
+        description:
+          "Set roles, approvals, audit logs, security rules, and operational workflows around your organization.",
+        icon: "ShieldCheck",
+      },
+      {
+        number: 3,
+        title: "Run Connected Operations",
+        description:
+          "Unify market data, portfolio tracking, execution, valuation, escrow, and wallet operations in one ecosystem.",
+        icon: "Network",
+      },
+    ] as ProcessStep[],
+    techStack: [
+      "Rust",
+      "Go",
+      "Python",
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "TimescaleDB",
+      "Redis",
+    ],
+    integrations: [
+      {
+        name: "SenedHub (senedhub.et)",
+        description:
+          "Financial and capital market data feeds connected across terminal, research, and portfolio tools.",
+      },
+      {
+        name: "Vyllion Wallet & Escrow",
+        description:
+          "Settlement, wallet balances, and escrow workflows shared across ecosystem platforms.",
+      },
+    ] as Integration[],
+    useCases: [
+      {
+        title: "Brokerages & Investment Firms",
+        description:
+          "Combine trading, terminal analytics, portfolio management, and compliance workflows.",
+        icon: "Briefcase",
+      },
+      {
+        title: "Issuers & Capital Raisers",
+        description:
+          "Support deal structuring, valuation, crowdfunding, and escrow-backed transactions.",
+        icon: "Building2",
+      },
+      {
+        title: "Analysts & Market Participants",
+        description:
+          "Access structured market data, quantitative tooling, and AI-assisted research.",
+        icon: "LineChart",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What products are inside the Vyllion ecosystem?",
+        answer:
+          "Key modules include Vyllion IBP, VyllionQuant, Vyllion HFT, Vyllion OS, Vyllion Cyber, Vyllion Crowdfund, VyllionTerminal, Vyllion IMS (Investment & Portfolio Management System), Vyllion AI, Vyllion Wallet, Vyllion Valuation, Vyllion Escrow, and SenedHub, along with additional modules.",
+        category: "products",
+      },
+      {
+        question: "Can Vyllion products be used individually?",
+        answer:
+          "Yes. Organizations can adopt specific modules or combine several tools within the ecosystem depending on their capital market workflows.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "mamas-circle",
+    name: "Mama's Circle",
+    tagline:
+      "A community and support platform for mothers navigating parenting and postpartum life.",
+    description:
+      "Mama's Circle is a dedicated community platform where mothers can talk openly, ask questions, share experiences, and find practical guidance on raising children. It also creates space for support around postpartum depression and emotional wellbeing, helping mothers connect with and learn from other mothers going through similar stages.",
+    shortDescription:
+      "Community platform for mothers to discuss parenting, access child-raising guidance, get postpartum depression support, and connect with other moms.",
+    icon: "Heart",
+    heroImage: "/images/products/mamas-circle.png",
+    features: [
+      {
+        title: "Motherhood Community",
+        description:
+          "Discussion spaces where mothers can connect, share experiences, and support one another.",
+        icon: "Users",
+      },
+      {
+        title: "Child-Raising Information",
+        description:
+          "Practical guidance and shared knowledge covering everyday parenting questions and stages.",
+        icon: "BookOpen",
+      },
+      {
+        title: "Postpartum Support",
+        description:
+          "Supportive resources and peer conversations centered on postpartum depression and maternal wellbeing.",
+        icon: "HeartHandshake",
+      },
+      {
+        title: "Safe, Moderated Discussions",
+        description:
+          "Structured spaces designed to keep conversations respectful, private, and helpful.",
+        icon: "ShieldCheck",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Join the Community",
+        description:
+          "Create a profile and join groups matching your stage of motherhood.",
+        icon: "Users",
+      },
+      {
+        number: 2,
+        title: "Learn & Discuss",
+        description:
+          "Read practical parenting guides, ask questions, and join peer discussions.",
+        icon: "MessageCircle",
+      },
+      {
+        number: 3,
+        title: "Find Support",
+        description:
+          "Connect with other mothers and access helpful information when you need it most.",
+        icon: "Heart",
+      },
+    ] as ProcessStep[],
+    techStack: ["Next.js", "React Native", "TypeScript", "Node.js", "PostgreSQL"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "New Mothers",
+        description:
+          "Find reassurance, postpartum support, and peer advice during early motherhood.",
+        icon: "Heart",
+      },
+      {
+        title: "Growing Families",
+        description:
+          "Exchange practical tips on raising children and handling everyday parenting challenges.",
+        icon: "Users",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "Who is Mama's Circle built for?",
+        answer:
+          "It is built for mothers who want a supportive space to discuss raising children, find helpful information, talk through postpartum depression, and meet other moms.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "gojo",
+    name: "Gojo",
+    tagline:
+      "A couples app for playing games and sharing quality time together.",
+    description:
+      "Gojo is a mobile app built for couples who want more fun, intentional ways to connect. It brings interactive games, conversation prompts, and shared activities into one place so partners can laugh, play, and spend better time together whether in person or apart.",
+    shortDescription:
+      "Couples app with interactive games and shared activities designed to help partners connect and have fun together.",
+    icon: "Gamepad2",
+    heroImage: "/images/products/gojo.png",
+    features: [
+      {
+        title: "Couples Games",
+        description:
+          "Play light, engaging games designed specifically for two people.",
+        icon: "Gamepad2",
+      },
+      {
+        title: "Shared Activities",
+        description:
+          "Explore ideas, challenges, and prompts to keep time together fresh and enjoyable.",
+        icon: "Sparkles",
+      },
+      {
+        title: "Private Couple Space",
+        description:
+          "A simple space shared only between partners to play, keep track of moments, and connect.",
+        icon: "Lock",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Pair Up",
+        description:
+          "Invite your partner into a private shared space on Gojo.",
+        icon: "Users",
+      },
+      {
+        number: 2,
+        title: "Play & Connect",
+        description:
+          "Choose from games and shared activities whenever you want to spend time together.",
+        icon: "Gamepad2",
+      },
+    ] as ProcessStep[],
+    techStack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "Date Nights In",
+        description:
+          "Turn ordinary evenings into playful time together with games built for couples.",
+        icon: "Heart",
+      },
+      {
+        title: "Long-Distance Couples",
+        description:
+          "Stay connected through shared games and light daily activities from anywhere.",
+        icon: "MessageCircle",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What does Gojo do?",
+        answer:
+          "Gojo is a couples app centered on games and shared activities that help partners spend fun, meaningful time together.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "volent",
+    name: "Volent",
+    tagline:
+      "End-to-end event and conference management from planning to wrap-up.",
+    description:
+      "Volent is an event and conference management platform built to handle the full event lifecycle in one place — similar in scope to Cvent. Organizers can plan schedules, manage registrations and ticketing, coordinate speakers and attendees, run check-ins, and oversee logistics for conferences, summits, workshops, and corporate events end to end.",
+    shortDescription:
+      "End-to-end event and conference management platform covering planning, registration, schedules, attendees, and event operations.",
+    icon: "CalendarDays",
+    heroImage: "/images/products/volent.png",
+    features: [
+      {
+        title: "Event Planning & Setup",
+        description:
+          "Configure event pages, venues, sessions, tracks, speakers, and organizer roles in one workspace.",
+        icon: "CalendarDays",
+      },
+      {
+        title: "Registration & Ticketing",
+        description:
+          "Handle attendee registration forms, ticket tiers, confirmations, and guest lists cleanly.",
+        icon: "ClipboardList",
+      },
+      {
+        title: "Schedules & Coordination",
+        description:
+          "Manage multi-day agendas, room assignments, speaker schedules, and attendee updates.",
+        icon: "Clock",
+      },
+      {
+        title: "On-Site Check-In & Tracking",
+        description:
+          "Support smooth attendee check-ins, attendance tracking, and post-event summaries.",
+        icon: "CheckCircle2",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Create Your Event",
+        description:
+          "Set up event details, agenda tracks, registration options, and speaker lineups.",
+        icon: "Settings",
+      },
+      {
+        number: 2,
+        title: "Manage Attendees",
+        description:
+          "Collect registrations, send updates, and keep guest lists organized.",
+        icon: "Users",
+      },
+      {
+        number: 3,
+        title: "Run Event Day",
+        description:
+          "Coordinate check-ins, sessions, and live schedule changes from one platform.",
+        icon: "CheckCircle2",
+      },
+    ] as ProcessStep[],
+    techStack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Redis"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "Conferences & Summits",
+        description:
+          "Coordinate multi-track programs, speakers, sponsors, and large attendee lists.",
+        icon: "Building2",
+      },
+      {
+        title: "Corporate & Community Events",
+        description:
+          "Organize workshops, launches, and gatherings without juggling spreadsheets.",
+        icon: "CalendarDays",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What kind of events is Volent built for?",
+        answer:
+          "Volent handles end-to-end event and conference organization, from planning and registration through schedules, check-in, and attendee management.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "one-more-day-omd",
+    name: "One More Day (OMD)",
+    tagline:
+      "Daily support and structure to help young people overcome addiction.",
+    description:
+      "One More Day (OMD) is a recovery and accountability platform focused on helping younger generations deal with addiction and work their way out of it one day at a time. It combines practical daily tracking, supportive guidance, and encouragement to make recovery more approachable and sustainable.",
+    shortDescription:
+      "Recovery support platform helping young people tackle addiction and build healthier habits one day at a time.",
+    icon: "LifeBuoy",
+    heroImage: "/images/products/one-more-day-omd.png",
+    features: [
+      {
+        title: "Day-by-Day Progress Tracking",
+        description:
+          "Track recovery milestones, daily check-ins, and streaks focused on taking things one day at a time.",
+        icon: "CheckCircle2",
+      },
+      {
+        title: "Youth-Focused Support",
+        description:
+          "Designed around the habits, pressures, and realities young people face when trying to quit an addiction.",
+        icon: "LifeBuoy",
+      },
+      {
+        title: "Practical Guidance & Tools",
+        description:
+          "Simple prompts, reflection tools, and helpful resources for managing urges and staying grounded.",
+        icon: "BookOpen",
+      },
+      {
+        title: "Privacy First",
+        description:
+          "Built as a private, non-judgmental space where users can focus on progress at their own pace.",
+        icon: "Lock",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Set Your Goal",
+        description:
+          "Start privately by choosing what habit or addiction you want to leave behind.",
+        icon: "Compass",
+      },
+      {
+        number: 2,
+        title: "Check In Daily",
+        description:
+          "Track each day, reflect on triggers, and follow practical steps to stay on track.",
+        icon: "CheckCircle2",
+      },
+      {
+        number: 3,
+        title: "Build Momentum",
+        description:
+          "See your progress grow over time and lean on supportive tools during hard moments.",
+        icon: "TrendingUp",
+      },
+    ] as ProcessStep[],
+    techStack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "Young Adults & Students",
+        description:
+          "Build daily accountability and healthier routines while stepping away from addictive habits.",
+        icon: "Users",
+      },
+      {
+        title: "Personal Recovery Journeys",
+        description:
+          "Keep a private log of check-ins, reflections, and progress one day at a time.",
+        icon: "Heart",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What is One More Day (OMD)?",
+        answer:
+          "OMD is a platform built to help young people address addiction and stay supported as they work out of it one day at a time.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "kenu",
+    name: "Kenu",
+    tagline:
+      "Track court case deadlines, organize legal records, and stay informed.",
+    description:
+      "Kenu is a platform for people handling court cases who need a reliable way to stay on top of deadlines, hearings, and case documents. It sends timely notifications, organizes case information in one place, and helps users keep their records clear and accessible instead of scattered across papers and messages.",
+    shortDescription:
+      "Court case tracking platform that sends deadline notifications, provides case information, and organizes legal records properly.",
+    icon: "Scale",
+    heroImage: "/images/products/kenu.png",
+    features: [
+      {
+        title: "Deadline & Hearing Alerts",
+        description:
+          "Receive timely reminders about upcoming court dates, filing deadlines, and required steps.",
+        icon: "Bell",
+      },
+      {
+        title: "Organized Case Records",
+        description:
+          "Keep case files, notes, dates, and supporting documents structured and easy to find.",
+        icon: "FolderOpen",
+      },
+      {
+        title: "Clear Case Information",
+        description:
+          "Access relevant case details and timelines in a straightforward format without digging through paperwork.",
+        icon: "FileText",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Add Your Case",
+        description:
+          "Record case details, key dates, parties, and existing documents.",
+        icon: "FolderPlus",
+      },
+      {
+        number: 2,
+        title: "Stay Notified",
+        description:
+          "Get alerted ahead of important deadlines and upcoming court appearances.",
+        icon: "Bell",
+      },
+      {
+        number: 3,
+        title: "Keep Everything Organized",
+        description:
+          "Update notes and records as the case progresses so nothing gets lost.",
+        icon: "CheckCircle2",
+      },
+    ] as ProcessStep[],
+    techStack: ["Next.js", "TypeScript", "Node.js", "PostgreSQL"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "Individuals With Court Cases",
+        description:
+          "Avoid missed dates and keep every document and reminder organized in one place.",
+        icon: "Scale",
+      },
+      {
+        title: "Legal Follow-Up & Documentation",
+        description:
+          "Maintain a clear chronological record of filings, notes, and deadlines.",
+        icon: "FileText",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What problem does Kenu solve?",
+        answer:
+          "Kenu helps people with court cases stay notified of deadlines, access organized case information, and manage their legal records properly.",
+        category: "products",
+      },
+    ] as FAQItem[],
+  },
+  {
+    slug: "kirkir",
+    name: "Kirkir",
+    tagline:
+      "Voice-enabled idea debating and presentation practice to clarify your thinking.",
+    description:
+      "Kirkir is a platform built to help people debate ideas, practice presentations, and sharpen their arguments out loud. With voice recording built in, users can speak through their points, review how they express themselves, and clarify both their ideas and delivery before stepping into a real room.",
+    shortDescription:
+      "Voice-enabled platform for debating ideas, practicing presentations, and clarifying thoughts and delivery.",
+    icon: "Mic",
+    heroImage: "/images/products/kirkir.png",
+    features: [
+      {
+        title: "Voice Recording & Playback",
+        description:
+          "Record practice runs and spoken arguments so you can hear how your ideas come across.",
+        icon: "Mic",
+      },
+      {
+        title: "Idea Debating",
+        description:
+          "Test assumptions, explore counterarguments, and sharpen your reasoning before presenting.",
+        icon: "MessageSquare",
+      },
+      {
+        title: "Presentation Practice",
+        description:
+          "Rehearse pitches, talks, and class or work presentations with clearer structure and pacing.",
+        icon: "Presentation",
+      },
+      {
+        title: "Clarity & Structure",
+        description:
+          "Turn rough spoken thoughts into clearer, more focused talking points and arguments.",
+        icon: "Sparkles",
+      },
+    ] as ProductFeature[],
+    howItWorks: [
+      {
+        number: 1,
+        title: "Pick a Topic or Deck",
+        description:
+          "Choose the idea you want to debate or the presentation you need to practice.",
+        icon: "BookOpen",
+      },
+      {
+        number: 2,
+        title: "Speak & Record",
+        description:
+          "Record your thoughts, pitch, or argument naturally using voice.",
+        icon: "Mic",
+      },
+      {
+        number: 3,
+        title: "Review & Clarify",
+        description:
+          "Refine weak points, organize your message, and practice again until it lands clearly.",
+        icon: "CheckCircle2",
+      },
+    ] as ProcessStep[],
+    techStack: ["Next.js", "TypeScript", "Node.js", "Audio/Voice APIs", "PostgreSQL"],
+    integrations: [] as Integration[],
+    useCases: [
+      {
+        title: "Founders & Professionals",
+        description:
+          "Rehearse pitches, board presentations, and tough Q&A before high-stakes meetings.",
+        icon: "Briefcase",
+      },
+      {
+        title: "Students & Speakers",
+        description:
+          "Practice debates, speeches, and classroom presentations with voice recording.",
+        icon: "Mic",
+      },
+    ] as UseCase[],
+    faq: [
+      {
+        question: "What is Kirkir used for?",
+        answer:
+          "Kirkir helps people debate ideas and practice presentations using voice recording so they can clarify their thinking and improve how they communicate.",
         category: "products",
       },
     ] as FAQItem[],

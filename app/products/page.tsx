@@ -20,22 +20,43 @@ import {
   ClipboardList,
   Shield,
   Monitor,
+  Network,
+  Gamepad2,
+  CalendarDays,
+  LifeBuoy,
+  Scale,
+  Mic,
   ArrowRight,
 } from "lucide-react";
 
 export const metadata = generatePageMetadata({
-  title: "Enterprise Software Products in Ethiopia | ERP, E-Invoicing & AI",
+  title: "Software Products | Vyllion, SenedHub, ERP, E-Invoicing & Apps",
   description:
-    "Explore enterprise software platforms engineered by NOVEK ICT Solutions: ERCA-certified e-invoicing SaaS, NOVEK ERP, NOVEK CRM, Tax Intelligence, Hospitality, and Capital Market systems in Ethiopia.",
+    "Explore 25 software products built by NOVEK ICT Solutions in Addis Ababa: Vyllion Capital Market Ecosystem, SenedHub (senedhub.et), NOVEK E-Invoicing, ERP, CRM, Tarik, Spark, Mama's Circle, Gojo, Volent, OMD, Kenu, and Kirkir.",
   path: "/products",
   keywords: [
-    "enterprise software products Ethiopia",
+    "software products Ethiopia",
+    "Vyllion Capital Market Ecosystem",
+    "SenedHub",
+    "senedhub.et",
+    "Vyllion IBP",
+    "VyllionQuant",
+    "Vyllion HFT",
+    "Vyllion IMS",
     "e-invoicing SaaS Ethiopia",
     "ERP software Addis Ababa",
     "CRM software Ethiopia",
     "tax intelligence Ethiopia",
     "capital market software Ethiopia",
     "hospitality management Ethiopia",
+    "Tarik app",
+    "Spark AI dating companion",
+    "Mama's Circle",
+    "Gojo couples app",
+    "Volent event management",
+    "One More Day OMD",
+    "Kenu court case tracker",
+    "Kirkir presentation debate app",
   ],
 });
 
@@ -58,6 +79,12 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   ClipboardList,
   Shield,
   Monitor,
+  Network,
+  Gamepad2,
+  CalendarDays,
+  LifeBuoy,
+  Scale,
+  Mic,
 };
 
 const ProductsPage = () => {
